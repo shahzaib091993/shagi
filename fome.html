@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <!-- css link -->
+    <link rel="stylesheet" href="style.css">
+    <!-- script link -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+    <div class="container-fluid p-0  overflow-hidden">
+        <div class="row w-100 mx-auto gy-5 gap-0 ">
+            <div class="col-lg-2 col-md-3 col-sm-12 col-12 asidebar p-0 ">
+                <!-- aside bar -->
+                <aside class=" shadow  " id="aside">
+                    <ul class="list-unstyled  p-2 ">
+                        <h6 class="text-secondary mt-2">MENU</h6>
+                        <li class="sidebar-link">
+                            <a href="#"
+                                class="sidebar-item  text-decoration-none d-flex align-items-center justify-content-between"
+                                data-bs-target="#foodMenu" data-bs-toggle="collapse">
+                                <span><i class="fa-regular fa-house "></i> Dashboard</span>
+                                <i class="fas fa-chevron-down me-2"></i>
+                            </a>
+                            <div class="collapse" id="foodMenu">
+                                <div class="card card-body border-0">
+                                    Ecommerce
+                                </div>
+                            </div>
+                        </li>
+
+                        <li class="sidebar-link">
+                            <a href="#" class="sidebar-item text-decoration-none" data-bs-target="#foodMenu"
+                                data-bs-toggle="collapse"><i class="bi bi-columns-gap"></i> <i
+                                    class="fa-regular fa-house"></i>
+                                Calender
+                            </a>
+
+                        </li>
+
+
+                        <li class="sidebar-link">
+                            <a href="#" class="sidebar-item  text-decoration-none " data-bs-target="#foodMenu"
+                                data-bs-toggle="collapse"><i class="bi bi-columns-gap "></i> <i
+                                    class="fa-regular fa-house "></i>
+                                User Profile
+                            </a>
+
+                        </li>
+                        <li class="sidebar-link">
+                            <a href="#"
+                                class="sidebar-item  text-decoration-none d-flex align-items-center justify-content-between"
+                                data-bs-target="#foodMenu2" data-bs-toggle="collapse">
+                                <span><i class="fa-regular fa-house "></i> Forms</span>
+                                <i class="fas fa-chevron-down me-2"></i>
+                            </a>
+                            <div class="collapse" id="foodMenu2">
+                                <div class="card card-body border-0">
+                                    Ecommerce
+                                </div>
+                            </div>
+                        </li>
+                        <li class="sidebar-link">
+                            <a href="#"
+                                class="sidebar-item  text-decoration-none d-flex align-items-center justify-content-between"
+                                data-bs-target="#foodMenu3" data-bs-toggle="collapse">
+                                <span><i class="fa-regular fa-house "></i> Table</span>
+                                <i class="fas fa-chevron-down me-2"></i>
+                            </a>
+                            <div class="collapse" id="foodMenu3">
+                                <div class="card card-body border-0">
+                                    Ecommerce
+                                </div>
+                            </div>
+                        </li>
+                        <li class="sidebar-link">
+                            <a href="#"
+                                class="sidebar-item  text-decoration-none d-flex align-items-center justify-content-between"
+                                data-bs-target="#foodMenu4" data-bs-toggle="collapse">
+                                <span><i class="fa-regular fa-house "></i> Pages</span>
+                                <i class="fas fa-chevron-down me-2"></i>
+                            </a>
+                            <div class="collapse" id="foodMenu4">
+                                <div class="card card-body border-0">
+                                    Ecommerce
+                                </div>
+                            </div>
+                        </li>
+
+                        <h6 class="text-secondary">OTHERS</h6>
+                        <li class="sidebar-link">
+                            <a href="#"
+                                class="sidebar-item  text-decoration-none d-flex align-items-center justify-content-between"
+                                data-bs-target="#foodMenu5" data-bs-toggle="collapse">
+                                <span><i class="fa-regular fa-house "></i> Charts</span>
+                                <i class="fas fa-chevron-down me-2"></i>
+                            </a>
+                            <div class="collapse" id="foodMenu5">
+                                <div class="card card-body border-0">
+                                    Ecommerce
+                                </div>
+                            </div>
+                        </li>
+                        <li class="sidebar-link">
+                            <a href="#"
+                                class="sidebar-item  text-decoration-none d-flex align-items-center justify-content-between"
+                                data-bs-target="#foodMenu6" data-bs-toggle="collapse">
+                                <span><i class="fa-regular fa-house "></i> UI Element</span>
+                                <i class="fas fa-chevron-down me-2"></i>
+                            </a>
+                            <div class="collapse" id="foodMenu6">
+                                <div class="card card-body border-0">
+                                    Ecommerce
+                                </div>
+                            </div>
+                        </li>
+                        <li class="sidebar-link">
+                            <a href="#"
+                                class="sidebar-item  text-decoration-none d-flex align-items-center justify-content-between"
+                                data-bs-target="#foodMenu7" data-bs-toggle="collapse">
+                                <span><i class="fa-regular fa-house "></i>Athentication</span>
+                                <i class="fas fa-chevron-down me-2"></i>
+                            </a>
+                            <div class="collapse" id="foodMenu7">
+                                <div class="card card-body border-0">
+                                    Ecommerce
+                                </div>
+                            </div>
+                        </li>
+
+
+
+                    </ul>
+                </aside>
+            </div>
+            <!-- navbar -->
+            <div class=" col-lg-10 col-md-9 col-sm-12 col-12 p-0 main2">
+                <nav class="navbar navbar-expand-lg bg-body-tertiary">
+                    <div class="container-fluid ">
+                        <!-- Toggle Button  -->
+                        <div class="ps-2 d-flex align-items-center w-100">
+                            <button class="btn border-0" id="aidetoggel" data-bs-toggle="offcanvas"
+                                data-bs-target="#sidebar" aria-controls="sidebar">
+                                ☰
+
+                            </button>
+                            <a class="navbar-brand fs-6 fw-bold" href="#">Tail Admin</a>
+                            <div class="position-relative">
+                                <input type="text" class="p-2 rounded-1 border-0  text-primary  text-dark"
+                                    placeholder="Search" />
+                                <span class="position-absolute popular"><i
+                                        class="fa-solid fa-magnifying-glass"></i></span>
+                            </div>
+                            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#navbarText" aria-controls="navbarText" aria-expanded="false"
+                                aria-label="Toggle navigation">
+                                <span class="navbar-toggler-icon"></span>
+                            </button>
+                            <div class="collapse navbar-collapse justify-content-end " id="navbarText">
+                                <span class="navbar-text d-flex  gap-5 align-items-center">
+                                    <li class="nav-item dropdown list-unstyled">
+                                        <a class="nav-link dropdown-toggle text-secondary " href="#" role="button"
+                                            data-bs-toggle="dropdown" aria-expanded="false"> Documentation </a>
+                                        <ul class="dropdown-menu dropdown-menu-end ss border-0 bg-transparent">
+                                            <li>
+                                                <a class="dropdown-item d-flex align-items-center bg-white shadow rounded-1"
+                                                    href="#">
+                                                    <div class="dropdown-item-icon"><i class="fa-solid fa-tablet"></i>
+                                                    </div>
+                                                    <div class="dropdown-item-text me-4">
+                                                        Documentation <br />
+                                                        <span>Usage instructions and refrence</span>
+                                                    </div>
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="dropdown-item d-flex align-items-center bg-white shadow rounded-1"
+                                                    href="#">
+                                                    <div class="dropdown-item-icon  rounded-pill"><i
+                                                            class="fa-solid fa-chevron-right"></i></div>
+                                                    <div class="dropdown-item-text">
+                                                        Documentation <br />
+                                                        <span>Usage instructions and refrence</span>
+                                                    </div>
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="dropdown-item d-flex align-items-center bg-white shadow rounded-1"
+                                                    href="#">
+                                                    <div class="dropdown-item-icon"><i class="fa-solid fa-tablet"></i>
+                                                    </div>
+                                                    <div class="dropdown-item-text">
+                                                        Documentation <br />
+                                                        <span>Usage instructions and refrence</span>
+                                                    </div>
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <div class="dropdown">
+                                        <button class="border-0 text-secondary  bg-transparent" type="button"
+                                            data-bs-toggle="dropdown" aria-expanded="false"><i
+                                                class="fa-solid fa-bell"></i></button>
+                                        <ul class="dropdown-menu dropdown-menu-end border-0 bg-transparent ">
+                                            <li class="">
+                                                <a href="" class=" dropdown-item   bg-primary p-3 rounded-1"> <i
+                                                        class="fa-solid fa-bell"></i>
+                                                    Alerts</a>
+                                            </li>
+                                            <li>
+                                                <a class="dropdown-item d-flex align-items-center bg-white shadow"
+                                                    href="#">
+                                                    <div class="dropdown-item-icon"><i
+                                                            class="fa-solid fa-lines-leaning"></i></div>
+                                                    <div class="dropdown-item-text"><span class="text-muted"> December
+                                                            19,2022</span> <br>
+                                                        <span>This is
+                                                            an alert message.It is..</span>
+                                                    </div>
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="dropdown-item d-flex align-items-center  bg-white shadow"
+                                                    href="#">
+                                                    <div class="dropdown-item-icon"><i class="fa-solid fa-bars"></i>
+                                                    </div>
+                                                    <div class="dropdown-item-text">
+                                                        <span class="text-muted"> December 19,2022</span><br />
+                                                        A new monthly report is...
+                                                    </div>
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="dropdown-item d-flex align-items-center  bg-white shadow"
+                                                    href="#">
+                                                    <div class="dropdown-item-icon"><i
+                                                            class="fa-solid fa-circle-exclamation"></i></div>
+                                                    <div class="dropdown-item-text "> <span class="text-muted"> December
+                                                            19,2022</span> <br>
+                                                        <span>Critical System failure, syst...</span>
+                                                    </div>
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="dropdown-item d-flex align-items-center  bg-white shadow"
+                                                    href="#">
+                                                    <div class="dropdown-item-icon"><i class="fa-solid fa-person"></i>
+                                                    </div>
+                                                    <div class="dropdown-item-text"><span class="text-muted"> December
+                                                            19,2022</span> <br>
+                                                        <span>New
+                                                            user
+                                                            request.Woody h...</span>
+                                                    </div>
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="dropdown ">
+                                        <button class="border-0 text-secondary  bg-transparent" type="button"
+                                            data-bs-toggle="dropdown" aria-expanded="false"><i
+                                                class="fa-solid fa-envelope"></i></button>
+                                        <ul class="dropdown-menu dropdown-menu-end border-0 bg-transparent ">
+                                            <li class="">
+                                                <a href="" class=" dropdown-item   bg-primary p-3 rounded-1"> <i
+                                                        class="fa-solid fa-envelope"></i><span class="ms-3"> Message
+                                                        Center</span></a>
+                                            </li>
+                                            <li>
+                                                <a class="dropdown-item d-flex align-items-center bg-white shadow"
+                                                    href="#">
+                                                    <div class="dropdown-item-icon"><img src="profile-2.png"
+                                                            class="w-75" alt=""></div>
+                                                    <div class="dropdown-item-text"><span class="text-muted"> December
+                                                            19,2022</span> <br>
+                                                        <span>This is
+                                                            an alert message.It is..</span>
+                                                    </div>
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="dropdown-item d-flex align-items-center bg-white shadow"
+                                                    href="#">
+                                                    <div class="dropdown-item-icon"><img src="profile-3.png"
+                                                            class="w-100" alt=""></div>
+                                                    <div class="dropdown-item-text"><span class="text-muted"> December
+                                                            19,2022</span> <br>
+                                                        <span>This is
+                                                            an alert message.It is..</span>
+                                                    </div>
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="dropdown-item d-flex align-items-center bg-white shadow"
+                                                    href="#">
+                                                    <div class="dropdown-item-icon"><img src="profile-4.png"
+                                                            class="w-100" alt=""></div>
+                                                    <div class="dropdown-item-text"><span class="text-muted"> December
+                                                            19,2022</span> <br>
+                                                        <span>This is
+                                                            an alert message.It is..</span>
+                                                    </div>
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="dropdown-item d-flex align-items-center bg-white shadow"
+                                                    href="#">
+                                                    <div class="dropdown-item-icon"><i class="fa-solid fa-envelope"></i>
+                                                    </div>
+                                                    <div class="dropdown-item-text"><span class="text-muted"> December
+                                                            19,2022</span> <br>
+                                                        <span>This is
+                                                            an alert message.It is..</span>
+                                                    </div>
+                                                </a>
+                                            </li>
+
+                                        </ul>
+                                    </div>
+
+                                </span>
+                            </div>
+                        </div>
+
+                </nav>
+                <!-- navbar end -->
+                <div class="container bg-secondary p-3  ">
+                    <div class="row w-100 gy-5 mx-auto">
+                        <div class="col-lg-10 col-md-12 col-sm-12 col-12 ">
+                            <h5>Forms Element</h5>
+                        </div>
+                        <div class="col-lg-2">
+                            <h6 class="fs-6">Home <span style="font-size: 12px;">Forms Element</span></h6>
+
+                        </div>
+
+                    </div>
+                    <div class="row w-100 gy-5 mx-auto">
+                        <div class="col-lg-6 col-md-12 col-sm-12 col-12">
+                            <div class="mb-3">
+                                <form class="bg-white p-2 rounded-2">
+                                    <label for="exampleFormControlInput1" class="form-label">Email address</label>
+                                    <input type="email" class="form-control" id="exampleFormControlInput1"
+                                        placeholder="name@example.com">
+                                    <label for="exampleFormControlInput1" class="form-label">Input with
+                                        Placeholder</label>
+                                    <input type="email" class="form-control" id="exampleFormControlInput1"
+                                        placeholder="name@gmail.com">
+                                    <label for="exampleFormControlInput1" class="form-label">Select input</label>
+                                    <input type="email" class="form-control" id="exampleFormControlInput1"
+                                        placeholder="name@example.com">
+                                    <label for="exampleFormControlInput1" class="form-label">Email address</label>
+                                    <select id="inputState" class="form-select">
+                                        <option selected>Choose...</option>
+                                        <option>...</option>
+                                    </select>
+                                    <label for="exampleFormControlInput1" class="form-label">Time Picker Input</label>
+                                    <input type="email" class="form-control" id="exampleFormControlInput1"
+                                        placeholder="name@example.com">
+                                </form>
+                                <form class="bg-white p-2 mt-4 rounded-2">
+                                    <label for="exampleFormControlInput1" class="form-label">Email address</label>
+                                    <select id="inputState" class="form-select">
+                                        <option selected>Choose...</option>
+                                        <option>...</option>
+                                    </select>
+                                    <label for="exampleFormControlInput1" class="form-label">Email address</label>
+                                    <select id="inputState" class="form-select">
+                                        <option selected>Choose...</option>
+                                        <option>...</option>
+                                    </select>
+                                </form>
+                                <form class="bg-white p-2 mt-4 rounded-2">
+                                    <h5>Textarea input field</h5>
+                                    <div class="mb-3">
+                                        <label for="exampleFormControlTextarea1" class="form-label">Example
+                                            textarea</label>
+                                        <textarea class="form-control" id="exampleFormControlTextarea1"
+                                            rows="6"></textarea>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="exampleFormControlTextarea1" class="form-label">Description</label>
+                                        <textarea class="form-control" id="exampleFormControlTextarea1"
+                                            rows="6">Enter your message</textarea>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="exampleFormControlTextarea1" class="form-label">Description</label>
+                                        <textarea class="form-control" id="exampleFormControlTextarea1"
+                                            rows="6">Enter your message</textarea>
+                                        <p>Please enter a valid message.
+
+                                        </p>
+                                    </div>
+
+                                </form>
+                                <form class="bg-white p-2 mt-4 rounded-2">
+                                    <h6>Input States</h6>
+                                    <p>Validation styles for error, success and disabled states on form controls.</p>
+                                    <div class="mb-3">
+                                        <label for="exampleFormControlInput1" class="form-label">Email address</label>
+                                        <input type="email" class="form-control" id="floatingInput"
+                                            placeholder="name@example.com">
+
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="exampleFormControlInput1" class="form-label">Email address</label>
+                                        <input type="email" class="form-control" id="floatingInput"
+                                            placeholder="name@example.com">
+
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="exampleFormControlInput1" class="form-label">Email address</label>
+                                        <input type="email" class="form-control" id="floatingInput"
+                                            placeholder="name@example.com">
+
+                                    </div>
+
+                                </form>
+                            </div>
+
+                        </div>
+                        <div class="col-lg-6 col-md-12 col-sm-12 col-12">
+                            <form class="bg-white p-4 rounded-2 ">
+                                <h5>Input Groups</h5>
+                                <hr>
+                                <div class="input-group mb-3">
+                                    <span class="input-group-text" id="basic-addon1">@</span>
+                                    <input type="text" class="form-control" placeholder="Username" aria-label="Username"
+                                        aria-describedby="basic-addon1">
+                                </div>
+                                <div class="input-group mb-3">
+                                    <span class="input-group-text" id="basic-addon1">@</span>
+                                    <input type="text" class="form-control" placeholder="Username" aria-label="Username"
+                                        aria-describedby="basic-addon1">
+                                </div>
+
+
+
+                                <div class="input-group mb-3">
+
+                                    <input type="text" class="form-control" aria-label="Amount (to the nearest dollar)">
+                                    <span class="input-group-text">.00</span>
+                                </div>
+                            </form>
+                            <form class="bg-white p-4 rounded-2 mt-1">
+                                <h5>File Input</h5>
+                                <hr>
+                                <div class="input-group mb-3">
+                                    <span class="input-group-text" id="basic-addon1">@</span>
+                                    <input type="text" class="form-control" placeholder="Username" aria-label="Username"
+                                        aria-describedby="basic-addon1">
+                                </div>
+                            </form>
+
+
+                            <div class="card mt-2 p-2">
+                                <div class="card-header">
+                                    <h5>CheckBox</h5>
+                                </div>
+                                <div class="card-body">
+                                    <div class="d-flex justify-content-between">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" value="" id="checkDefault">
+                                            <label class="form-check-label" for="checkDefault">
+                                                Default checkbox
+                                            </label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" value="" id="checkDefault">
+                                            <label class="form-check-label" for="checkDefault">
+                                                Default checkbox
+                                            </label>
+                                        </div>
+                                        <div class="form-check disabled">
+                                            <input class="form-check-input" type="checkbox" value="" id="checkDefault">
+                                            <label class="form-check-label" for="checkDefault">
+                                                Default checkbox
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card mt-2 p-2">
+                                <div class="card-header">
+                                    <h5>CheckBox</h5>
+                                </div>
+                                <div class="card-body">
+                                    <div class="d-flex justify-content-between">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" value="" id="checkDefault">
+                                            <label class="form-check-label" for="checkDefault">
+                                                Default checkbox
+                                            </label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" value="" id="checkDefault">
+                                            <label class="form-check-label" for="checkDefault">
+                                                Default checkbox
+                                            </label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" value="" id="checkDefault">
+                                            <label class="form-check-label" for="checkDefault">
+                                                Default checkbox
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card mt-2 p-2">
+                                <div class="card-header">
+                                    <h5>CheckBox</h5>
+                                </div>
+                                <div class="card-body ">
+                                    <div class="d-flex justify-content-between">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" value="" id="checkDefault">
+                                            <label class="form-check-label" for="checkDefault">
+                                                Default checkbox
+                                            </label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" value="" id="checkDefault">
+                                            <label class="form-check-label" for="checkDefault">
+                                                Default checkbox
+                                            </label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" value="" id="checkDefault">
+                                            <label class="form-check-label" for="checkDefault">
+                                                Default checkbox
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="d-flex justify-content-between mt-2">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" value="" id="checkDefault">
+                                            <label class="form-check-label" for="checkDefault">
+                                                Default checkbox
+                                            </label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" value="" id="checkDefault">
+                                            <label class="form-check-label" for="checkDefault">
+                                                Default checkbox
+                                            </label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" value="" id="checkDefault">
+                                            <label class="form-check-label" for="checkDefault">
+                                                Default checkbox
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card p-2 mt-2">
+                                <div class="card-header">
+                                    <h6>Dropzone</h6>
+                                </div>
+                                <div class="card-body   bg-secondary ">
+                                    <div class=" m-auto d-flex flex-column justify-content-center align-items-center text-center"
+                                        >
+                                        <span class="p-3 bg-primary rounded-5">
+                                            <i class="fa-regular fa-house"></i>
+                                        </span>
+                                        <h6 class="text-white">Drag & Drop Files Here</h6>
+                                        <p class="w-50 text-white">Drag and drop your PNG, JPG, WebP, SVG images here or
+                                            browse</p>
+                                        <a href="#" class="text-primary">Browse File</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

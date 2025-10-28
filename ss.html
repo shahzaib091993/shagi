@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <!-- css link -->
+    <link rel="stylesheet" href="style.css">
+    <!-- script link -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+    <div class="container-fluid p-0">
+        <div class="row w-100 mx-auto  g-0">
+            <div class="col-lg-3 col-md-3 col-sm-12 col-12 asidebar">
+                <!-- aside bar -->
+                <aside class=" bg-black p-3 " id="aside">
+                    <ul class="list-unstyled ">
+                        <h3 class="head"><i class="fa-solid fa-bars-staggered bg-primary p-2 rounded-2 text-white fs-4"
+                                style="width: 19%;"></i> Tail Admin</h3>
+                        <h6 class="text-secondary mt-4 ">MENU</h6>
+                        <!-- <h6 class="text-secondary mt-2">MENU</h6> -->
+                        <li class="sidebar-link">
+                            <a href="#"
+                                class="sidebar-item  text-decoration-none d-flex align-items-center justify-content-between"
+                                data-bs-target="#food1" data-bs-toggle="collapse" aria-expanded="false">
+                                <span><i class="fa-solid fa-grip"></i> Dashboard</span>
+                                <div class="arrow">
+                                    <i class="fa-solid fa-chevron-right"></i>
+                                </div>
+                            </a>
+                            <div class="collapse" id="food1">
+                                <div class="card card-body border-0">
+                                    Ecommerce
+                                </div>
+                            </div>
+                        </li>
+
+                        <li class="sidebar-link">
+                            <a href="#"
+                                class="sidebar-item  text-decoration-none d-flex align-items-center justify-content-between"
+                                data-bs-target="#food1" data-bs-toggle="collapse">
+                                <span> <i class="fa-regular fa-calendar"></i> Calender</span>
+
+                            </a>
+
+                        </li>
+
+                        <li class="sidebar-link">
+                            <a href="#"
+                                class="sidebar-item  text-decoration-none d-flex align-items-center justify-content-between"
+                                data-bs-target="#food1" data-bs-toggle="collapse">
+                                <span> <i class="fa-regular fa-user"></i> User Profile</span>
+
+                            </a>
+
+                        </li>
+                        <li class="sidebar-link">
+                            <a href="#"
+                                class="sidebar-item  text-decoration-none d-flex align-items-center justify-content-between"
+                                data-bs-target="#food2" data-bs-toggle="collapse" aria-expanded="false">
+                                <span><i class="fa-regular fa-file"></i> Forms</span>
+                                <div class="arrow">
+                                    <i class="fa-solid fa-chevron-right"></i>
+                                </div>
+                            </a>
+                            <div class="collapse" id="food2">
+                                <div class="card card-body border-0">
+                                    Ecommerce
+                                </div>
+                            </div>
+                        </li>
+                        <li class="sidebar-link">
+                            <a href="#"
+                                class="sidebar-item  text-decoration-none d-flex align-items-center justify-content-between"
+                                data-bs-target="#food3" data-bs-toggle="collapse" aria-expanded="false">
+                                <span><i class="fa-solid fa-grip"></i> Tables</span>
+                                <div class="arrow">
+                                    <i class="fa-solid fa-chevron-right"></i>
+                                </div>
+                            </a>
+                            <div class="collapse" id="food3">
+                                <div class="card card-body border-0">
+                                    Ecommerce
+                                </div>
+                            </div>
+                        </li>
+                        <li class="sidebar-link">
+                            <a href="#"
+                                class="sidebar-item  text-decoration-none d-flex align-items-center justify-content-between"
+                                data-bs-target="#food4" data-bs-toggle="collapse" aria-expanded="false">
+                                <span><i class="fa-solid fa-grip"></i> Pages</span>
+                                <div class="arrow">
+                                    <i class="fa-solid fa-chevron-right"></i>
+                                </div>
+                            </a>
+                            <div class="collapse" id="food4">
+                                <div class="card card-body border-0">
+                                    Ecommerce
+                                </div>
+                            </div>
+                        </li>
+                        <h6 class="text-secondary mt-4 ">Others</h6>
+                        <li class="sidebar-link">
+                            <a href="#"
+                                class="sidebar-item  text-decoration-none d-flex align-items-center justify-content-between"
+                                data-bs-target="#food5" data-bs-toggle="collapse" aria-expanded="false">
+                                <span> <i class="fa-regular fa-camera"></i> Charts</span>
+                                <div class="arrow">
+                                    <i class="fa-solid fa-chevron-right"></i>
+                                </div>
+                            </a>
+                            <div class="collapse" id="food5">
+                                <div class="card card-body border-0">
+                                    Ecommerce
+                                </div>
+                            </div>
+                        </li>
+                        <li class="sidebar-link">
+                            <a href="#"
+                                class="sidebar-item  text-decoration-none d-flex align-items-center justify-content-between"
+                                data-bs-target="#food6" data-bs-toggle="collapse" aria-expanded="false">
+                                <span><i class="fa-regular fa-face-smile"></i> UI Elements</span>
+                                <div class="arrow">
+                                    <i class="fa-solid fa-chevron-right"></i>
+                                </div>
+                            </a>
+                            <div class="collapse" id="food6">
+                                <div class="card card-body border-0">
+                                    Ecommerce
+                                </div>
+                            </div>
+                        </li>
+                        <li class="sidebar-link">
+                            <a href="#"
+                                class="sidebar-item  text-decoration-none d-flex align-items-center justify-content-between"
+                                data-bs-target="#food7" data-bs-toggle="collapse" aria-expanded="false">
+                                <span><i class="fa-regular fa-image"></i> Authenthication</span>
+                                <div class="arrow">
+                                    <i class="fa-solid fa-chevron-right"></i>
+                                </div>
+                            </a>
+                            <div class="collapse" id="food7">
+                                <div class="card card-body border-0">
+                                    Ecommerce
+                                </div>
+                            </div>
+                        </li>
+
+
+
+
+
+                    </ul>
+                </aside>
+            </div>
+            <!-- asidebar end -->
+            <div class="col-lg-9">
+
+                <nav class="navbar navbar-expand-lg bg-body-tertiary">
+                    <div class="container-fluid ">
+                        <!-- Toggle Button  -->
+                        <div class="ps-2 d-flex align-items-center w-100">
+                            <button class="btn border-0 " id="aidetoggel" data-bs-toggle="offcanvas"
+                                data-bs-target="#sidebar" aria-controls="sidebar">
+                                ☰
+
+                            </button>
+
+                            <div class="input-group flex-nowrap w-50">
+                                <span class="input-group-text" id="addon-wrapping"><i class="fa-solid fa-magnifying-glass bg-transparent"></i></span>
+                                <input type="text"  class="form-control"placeholder="Search or type of command "  aria-label="Username"
+                                    aria-describedby="addon-wrapping">
+                                    
+                            </div>
+                            <button class="navbar-toggler d-sm-none" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#navbarText" aria-controls="navbarText" aria-expanded="false"
+                                aria-label="Toggle navigation">
+                                <span class="navbar-toggler-icon"></span>
+                            </button>
+                            <div class="collapse navbar-collapse justify-content-end " id="navbarText">
+                                <span class="navbar-text d-flex  gap-5 align-items-center">
+                                    <li class="nav-item dropdown list-unstyled ">
+                                        <a class="nav-link text-secondary  " href="#" role="button"
+                                            data-bs-toggle="dropdown" aria-expanded="false"><i class="fa-regular fa-moon fs-5  fw-lighter"></i> </a>
+                                     
+                                    </li>
+                                    <div class="dropdown">
+                                        <button class="border-0 text-secondary  bg-transparent" type="button"
+                                            data-bs-toggle="dropdown" aria-expanded="false"><i
+                                                class="fa-solid fa-bell"></i></button>
+                                        <ul class="dropdown-menu dropdown-menu-end border-0 bg-transparent ">
+                                            <li class="">
+                                                <a href="" class=" dropdown-item   bg-primary p-3 rounded-1"> <i
+                                                        class="fa-solid fa-bell"></i>
+                                                    Alerts</a>
+                                            </li>
+                                            <li>
+                                                <a class="dropdown-item d-flex align-items-center bg-white shadow"
+                                                    href="#">
+                                                    <div class="dropdown-item-icon"><i
+                                                            class="fa-solid fa-lines-leaning"></i></div>
+                                                    <div class="dropdown-item-text"><span class="text-muted"> December
+                                                            19,2022</span> <br>
+                                                        <span>This is
+                                                            an alert message.It is..</span>
+                                                    </div>
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="dropdown-item d-flex align-items-center  bg-white shadow"
+                                                    href="#">
+                                                    <div class="dropdown-item-icon"><i class="fa-solid fa-bars"></i>
+                                                    </div>
+                                                    <div class="dropdown-item-text">
+                                                        <span class="text-muted"> December 19,2022</span><br />
+                                                        A new monthly report is...
+                                                    </div>
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="dropdown-item d-flex align-items-center  bg-white shadow"
+                                                    href="#">
+                                                    <div class="dropdown-item-icon"><i
+                                                            class="fa-solid fa-circle-exclamation"></i></div>
+                                                    <div class="dropdown-item-text "> <span class="text-muted"> December
+                                                            19,2022</span> <br>
+                                                        <span>Critical System failure, syst...</span>
+                                                    </div>
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="dropdown-item d-flex align-items-center  bg-white shadow"
+                                                    href="#">
+                                                    <div class="dropdown-item-icon"><i class="fa-solid fa-person"></i>
+                                                    </div>
+                                                    <div class="dropdown-item-text"><span class="text-muted"> December
+                                                            19,2022</span> <br>
+                                                        <span>New
+                                                            user
+                                                            request.Woody h...</span>
+                                                    </div>
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="dropdown ">
+                                        <button class="border-0 text-secondary  bg-transparent" type="button"
+                                            data-bs-toggle="dropdown" aria-expanded="false"><i
+                                                class="fa-solid fa-envelope"></i></button>
+                                        <ul class="dropdown-menu dropdown-menu-end border-0 bg-transparent ">
+                                            <li class="">
+                                                <a href="" class=" dropdown-item   bg-primary p-3 rounded-1"> <i
+                                                        class="fa-solid fa-envelope"></i><span class="ms-3"> Message
+                                                        Center</span></a>
+                                            </li>
+                                            <li>
+                                                <a class="dropdown-item d-flex align-items-center bg-white shadow"
+                                                    href="#">
+                                                    <div class="dropdown-item-icon"><img src="profile-2.png"
+                                                            class="w-75" alt=""></div>
+                                                    <div class="dropdown-item-text"><span class="text-muted"> December
+                                                            19,2022</span> <br>
+                                                        <span>This is
+                                                            an alert message.It is..</span>
+                                                    </div>
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="dropdown-item d-flex align-items-center bg-white shadow"
+                                                    href="#">
+                                                    <div class="dropdown-item-icon"><img src="profile-3.png"
+                                                            class="w-100" alt=""></div>
+                                                    <div class="dropdown-item-text"><span class="text-muted"> December
+                                                            19,2022</span> <br>
+                                                        <span>This is
+                                                            an alert message.It is..</span>
+                                                    </div>
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="dropdown-item d-flex align-items-center bg-white shadow"
+                                                    href="#">
+                                                    <div class="dropdown-item-icon"><img src="profile-4.png"
+                                                            class="w-100" alt=""></div>
+                                                    <div class="dropdown-item-text"><span class="text-muted"> December
+                                                            19,2022</span> <br>
+                                                        <span>This is
+                                                            an alert message.It is..</span>
+                                                    </div>
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="dropdown-item d-flex align-items-center bg-white shadow"
+                                                    href="#">
+                                                    <div class="dropdown-item-icon"><i class="fa-solid fa-envelope"></i>
+                                                    </div>
+                                                    <div class="dropdown-item-text"><span class="text-muted"> December
+                                                            19,2022</span> <br>
+                                                        <span>This is
+                                                            an alert message.It is..</span>
+                                                    </div>
+                                                </a>
+                                            </li>
+
+                                        </ul>
+                                    </div>
+
+                                </span>
+                            </div>
+                        </div>
+
+                </nav>
+                <!-- navbar end -->
+            </div>
+        </div>
+    </div>
+    <!-- Bootstrap JS (includes Popper) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+
+</html>
