@@ -12,17 +12,18 @@
     <link rel="stylesheet" href="style.css">
     <!-- script link -->
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
 </head>
 
 <body>
     <div class="container-fluid p-0">
         <div class="row w-100 mx-auto  g-0">
-            <div class="col-lg-3 col-md-3 col-sm-12 col-12 asidebar">
+            <div class="col-lg-2 col-md-3 col-sm-12 col-12 position-fixed">
                 <!-- aside bar -->
-                <aside class=" bg-black p-3 " id="aside">
-                    <ul class="list-unstyled ">
+                <aside class=" h-100 drop p-3  " id="aside">
+                    <ul class="list-unstyled  ">
                         <h3 class="head"><i class="fa-solid fa-bars-staggered bg-primary p-2 rounded-2 text-white fs-4"
-                                style="width: 19%;"></i> Tail Admin</h3>
+                                style="width: 21%;"></i> Tail Admin</h3>
                         <h6 class="text-secondary mt-4 ">MENU</h6>
                         <!-- <h6 class="text-secondary mt-2">MENU</h6> -->
                         <li class="sidebar-link">
@@ -160,7 +161,7 @@
                 </aside>
             </div>
             <!-- asidebar end -->
-            <div class="col-lg-9">
+            <div class="col-lg-10 col-md-12 col-sm-12 col-12" style="margin-left: 199px;">
 
                 <nav class="navbar navbar-expand-lg bg-body-tertiary">
                     <div class="container-fluid ">
@@ -172,28 +173,32 @@
 
                             </button>
 
-                            <div class="input-group flex-nowrap w-50">
-                                <span class="input-group-text" id="addon-wrapping"><i class="fa-solid fa-magnifying-glass bg-transparent"></i></span>
-                                <input type="text"  class="form-control"placeholder="Search or type of command "  aria-label="Username"
-                                    aria-describedby="addon-wrapping">
-                                    
-                            </div>
+                            <form action="">
+                                <div class="input-group flex-nowrap w-1 ">
+                                    <button class="input-group-text" type="submit" id="addon-wrapping"><i
+                                            class="fa-solid fa-magnifying-glass bg-transparent"></i></button>
+                                    <input type="text" name="user" class="form-control shadow-none"
+                                        placeholder="Search " aria-label="Username" aria-describedby="addon-wrapping">
+
+                                </div>
+                            </form>
                             <button class="navbar-toggler d-sm-none" type="button" data-bs-toggle="collapse"
                                 data-bs-target="#navbarText" aria-controls="navbarText" aria-expanded="false"
                                 aria-label="Toggle navigation">
                                 <span class="navbar-toggler-icon"></span>
                             </button>
                             <div class="collapse navbar-collapse justify-content-end " id="navbarText">
-                                <span class="navbar-text d-flex  gap-5 align-items-center">
+                                <span class="navbar-text d-flex gap-1  align-items-center">
                                     <li class="nav-item dropdown list-unstyled ">
-                                        <a class="nav-link text-secondary  " href="#" role="button"
-                                            data-bs-toggle="dropdown" aria-expanded="false"><i class="fa-regular fa-moon fs-5  fw-lighter"></i> </a>
-                                     
+                                        <a class="nav-link text-secondary " id="darkbtn" href="#" role="button"
+                                            data-bs-toggle="dropdown" aria-expanded="false"><i
+                                                class="fa-regular fa-moon bellicon fs-5  fw-lighter"></i> </a>
+
                                     </li>
                                     <div class="dropdown">
                                         <button class="border-0 text-secondary  bg-transparent" type="button"
                                             data-bs-toggle="dropdown" aria-expanded="false"><i
-                                                class="fa-solid fa-bell"></i></button>
+                                                class="fa-solid fa-bell bellicon"></i></button>
                                         <ul class="dropdown-menu dropdown-menu-end border-0 bg-transparent ">
                                             <li class="">
                                                 <a href="" class=" dropdown-item   bg-primary p-3 rounded-1"> <i
@@ -249,11 +254,14 @@
                                             </li>
                                         </ul>
                                     </div>
-                                    <div class="dropdown ">
-                                        <button class="border-0 text-secondary  bg-transparent" type="button"
-                                            data-bs-toggle="dropdown" aria-expanded="false"><i
-                                                class="fa-solid fa-envelope"></i></button>
-                                        <ul class="dropdown-menu dropdown-menu-end border-0 bg-transparent ">
+
+                                    <button class="border-0   text-secondary bg-transparent" type="button"
+                                        data-bs-toggle="dropdown" aria-expanded="false"> <img
+                                            src="assets/images/bb9b3d41-665d-4de6-bacc-5782910fbf36 (1).png"
+                                            class=" border border-black rounded-circle p-1  " style="width: 39px;"
+                                            alt="">
+
+                                        <ul class="dropdown-menu dropdown-menu-end border-0  ">
                                             <li class="">
                                                 <a href="" class=" dropdown-item   bg-primary p-3 rounded-1"> <i
                                                         class="fa-solid fa-envelope"></i><span class="ms-3"> Message
@@ -309,19 +317,269 @@
                                             </li>
 
                                         </ul>
-                                    </div>
-
-                                </span>
+                                    </button>
                             </div>
+
+                            </span>
                         </div>
+                    </div>
 
                 </nav>
                 <!-- navbar end -->
+                <section class="py-3 main1">
+
+                    <div class="row w-100 mx-auto gy-5 ">
+                        <div class="col-lg-8 col-md-12 col-sm-12 col-12">
+                            <div class="row w-100 mx-auto">
+                                <div class="col-lg-6 col-md-6 col-sm-12 col-12">
+                                    <div class="card rounded-3">
+                                        <div class="card-body align-items-center">
+                                            <i class="fa-regular fa-user fs-4 p-3  rounded-2"
+                                                style="background-color: rgb(242, 244, 247); width: 47px;"></i>
+                                        </div>
+                                        <div class="card-body">
+                                            <h6 class="ms-1">Customers</h6>
+                                        </div>
+                                        <div class="card-header bg-transparent">
+                                            <div class=" d-flex">
+                                                <div>
+                                                    <h2>345,6</h2>
+                                                </div>
+                                                <div class="ms-auto">
+                                                    <span class="badge rounded-pill  mt-2"> <i
+                                                            class="fa-solid fa-arrow-up"></i>
+                                                        11.01%</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6 col-md-6 col-sm-12 col-12">
+                                    <div class="card rounded-3">
+                                        <div class="card-body align-items-center">
+                                            <i class="fa-regular fa-user fs-4 p-3 rounded-2"
+                                                style="background-color: rgb(242, 244, 247);  width: 47px;"></i>
+                                        </div>
+                                        <div class="card-body">
+                                            <h6 class="ms-1">Customers</h6>
+                                        </div>
+                                        <div class="card-header bg-transparent">
+                                            <div class=" d-flex">
+                                                <div>
+                                                    <h2>345,6</h2>
+                                                </div>
+                                                <div class="ms-auto">
+                                                    <span class="badge rounded-pill vadh  mt-2"> <i
+                                                            class="fa-solid fa-arrow-up"></i>
+                                                        11.01%</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- chart 1 -->
+                                <div class="col-lg-12  col-md-12 col-sm-12 col-12">
+                                    <div class="mt-3">
+                                        <div class="card p-2" style="max-height: 210px;">
+                                            <h5 class="card-title fw-semibold">Project Statistics</h5>
+                                            <div id="chart2"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- card 3 -->
+                        <div class="col-lg-4 col-md-12 col-sm-12 ">
+                            <div class=" card p-2 ">
+                                <div class="d-flex justify-content-between ">
+                                    <div class=" card-header bg-transparent">
+                                        <h3>Monthly Target</h3>
+                                        <p class="text-secondary">Target you’ve set for each month</p>
+                                    </div>
+                                    <div>
+                                        <div class="dropdown">
+                                            <button class="border-0 bg-transparent" type="button"
+                                                data-bs-toggle="dropdown" aria-expanded="false">
+                                                <i class="fa-solid fa-ellipsis-vertical"></i>
+                                            </button>
+                                            <ul class="dropdown-menu">
+                                                <li><a class="dropdown-item" href="#">Action</a></li>
+                                                <li><a class="dropdown-item" href="#">Another action</a></li>
+                                                <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+
+                                </div>
+                                <div class="card-body">
+                                    <div class="text-center activ">
+                                        <h3 class="fs-2 fw-bolder mt-3">75.75%</h3>
+                                        <span class="badge rounded-pill text-bg-success mt-2 " style="font-size: 8px;">
+                                            <i class="fa-solid fa-arrow-up"></i>
+                                            +11%</span>
+                                        <p class="mt-5">You earn $3287 today, it's higher than last month. Keep up
+                                            your
+                                            good work!</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class=" caps d-flex justify-content-between p-3 rounded-3">
+                                <div>
+                                    <h6 class="text-secondary">Target</h6>
+                                    <span class="fs-5 fw-bold">$20K</span>
+                                </div>
+                                <div>
+                                    <h6 class="text-secondary">Target</h6>
+                                    <span class="fs-5 fw-bold">$20K</span>
+                                </div>
+                                <div>
+                                    <h6 class="text-secondary">Target</h6>
+                                    <span class="fs-5 fw-bold">$20K</span>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </section>
+                <section>
+                    <!-- chart 2 -->
+                    <div class="container">
+                        <div class="row w-100 mx-auto ">
+                            <div class="col-lg-12 col-md-12 col-sm-12 col-12">
+                                <div class="card shadow-sm h-100 w-100">
+                                    <div class="card-body">
+                                        <h5 class="card-title text-center">📈 Line Chart</h5>
+                                        <canvas id="lineChart" style="max-height: 225px;"></canvas>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </section>
+                <section>
+                    <!-- card 4 -->
+                    <div class="container">
+                        <div class="row w-100 mx-auto">
+                            <div class="col-lg-6 col-md-12 col-sm-6 col-12 ">
+                                <div class=" card  mt-3 p-3">
+                                    <div class="d-flex justify-content-between ">
+                                        <div class=" card-body drop">
+                                            <h3>Monthly Target</h3>
+                                            <p class="text-secondary">Target you’ve set for each month</p>
+                                        </div>
+                                        <div>
+                                            <div class="dropdown">
+                                                <button class="border-0 bg-transparent" type="button"
+                                                    data-bs-toggle="dropdown" aria-expanded="false">
+                                                    <i class="fa-solid fa-ellipsis-vertical"></i>
+                                                </button>
+                                                <ul class="dropdown-menu dropdown-menu-end">
+                                                    <li><a class="dropdown-item" href="#">Action</a></li>
+                                                    <li><a class="dropdown-item" href="#">Another action</a></li>
+                                                    <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                    <div class="bg-white shadow ms-3">
+                                        <h2>📈 Simple Line Graph</h2>
+                                        <canvas id="myChart" width="400" height="200"></canvas>
+                                    </div>
+
+                                </div>
+                            </div>
+                            <!-- card 5 -->
+                            <div class="col-lg-6 col-md-12 col-sm-1 col-12   ">
+                                <table class=" table ">
+                                    <div class="d-flex justify-content-between mt-3">
+                                        <div>
+                                            <h3>Recent Orders</h3>
+                                        </div>
+                                        <div>
+                                            <button type="button " class="btn btn-light border-black">Filters</button>
+                                            <button type="button" class="btn btn-light border-black">See all</button>
+                                        </div>
+                                    </div>
+                                    <hr>
+                                    <thead>
+                                        <tr>
+                                            <th scope="col">Products</th>
+                                            <th scope="col">Category</th>
+                                            <th scope="col">Price</th>
+                                            <th scope="col">Status</th>
+
+                                        </tr>
+
+                                    </thead>
+
+                                    <tbody>
+                                        <tr>
+                                            <th scope="row" style="font-size: 12px;"><img src="product-01 (1).jpg"
+                                                    class="img-fluid" style="width: 15%;" alt="">MacBook Pro 13”</th>
+                                            <td class="tab text-secondary"> $2399.00</td>
+                                            <td class="tab text-secondary">Laptop</td>
+                                            <td class="tab"><span class="badge text-bg-success ">Primary</span></td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row" style="font-size: 12px;"><img src="product-01 (1).jpg"
+                                                    class="img-fluid" style="width: 15%;" alt="">MacBook Pro 13”</th>
+                                            <td class="tab text-secondary"> $2399.00</td>
+                                            <td class="tab text-secondary">Laptop</td>
+                                            <td class="tab"><span class="badge text-bg-warning ">Primary</span></td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row" style="font-size: 12px;"><img src="product-01 (1).jpg"
+                                                    class="img-fluid" style="width: 15%;" alt="">MacBook Pro 13”</th>
+                                            <td class="tab text-secondary"> $2399.00</td>
+                                            <td class="tab text-secondary">Laptop</td>
+                                            <td class="tab"><span class="badge text-bg-success ">Primary</span></td>
+                                        </tr>
+
+                                        <tr>
+                                            <th scope="row" style="font-size: 12px;"><img src="product-01 (1).jpg"
+                                                    class="img-fluid" style="width: 15%;" alt="">MacBook Pro 13”</th>
+                                            <td class="tab text-secondary"> $2399.00</td>
+                                            <td class="tab text-secondary">Laptop</td>
+                                            <td class="tab"><span class="badge text-bg-danger ">Primary</span></td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row" style="font-size: 12px;"><img src="product-01 (1).jpg"
+                                                    class="img-fluid" style="width: 15%;" alt="">MacBook Pro 13”</th>
+                                            <td class="tab text-secondary"> $2399.00</td>
+                                            <td class="tab text-secondary">Laptop</td>
+                                            <td class="tab"><span class="badge text-bg-success ">Primary</span></td>
+                                        </tr>
+
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+
+                </section>
+
             </div>
+
+
+
+
+
+
+
+
         </div>
     </div>
+    </div>
+    <script src="assets/js/script.js"></script>
     <!-- Bootstrap JS (includes Popper) -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
 
 </body>
 
